@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andile Mostert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ******************************************************************************************************************************************** -->
+
+    <!-- HEADER SECTION -->
+    <header id="header">
+        <div id="myPhoto-container">
+            <img src="images/AI.jpg" alt="Andile Mostert" id="myPhoto">
+                 <div id="name-text">
+                     <h3 id="intro"> Hi, I Am</h3>
+                         <h1 id="myName"> Andile Mostert </h1>
+                             <h6 id= "myWork"><b>A Full Stack Software Developer Freelancer.</b></h6>   
+                             <!-- Buttons -->
+                                 <div id="header-buttons">
+                                    <a href="resume.html">
+                                    <button class="header-btn">Resume</button>
+                                    </a>
+                                    <a href="contact.html">
+                                    <button class="header-btn">Contact Me</button>
+                                    </a>
+                                </div>
+                 </div>
+         </div>
+    </header>
+
+<!-- ******************************************************************************************************************************************** -->
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about-me">
+        <h1>About Me</h1>
+        <p>
+            I am a motivated and detail-oriented aspiring Software Engineer with a strong academic<br>
+            foundation in computer science and modern software development. I hold an Certificate<br>
+            in Full Stack Software Engineering  and currently I am pursuing a Bachelor of Science in Computer Science.
+        </p>
+
+        <p>
+            I have hands-on experience working with HTML, CSS, C++, and Java. I am capable of building<br> and managing
+            databases, developing structured applications, and implementing efficient,<br> maintainable code.
+            My skill set also includes network technologies, AWS cloud services to be specific,<br> and cybersecurity practices,
+            which I am strengthening through Cisco Cybersecurity certification.
+        </p>
+
+        <p>
+            Alongside my studies, I work full time as a Landscape Architect. This role has strengthened
+            my<br> project management, analytical thinking, attention to detail, and problem-solving skills.
+        </p>
+    </section>
+
+<!-- ******************************************************************************************************************************************** -->
+
+    <!-- SKILLS  -->
+     <section id="skills">
+        <h1>Technical Skills</h1>
+        <div class="skills-grid">
+            <div class="skill-box">
+                <p class="skill-name">HTML <br> Experience: 2 Years </p>
+                <span class="skill-arrow">⬇</span>
+                <img src="images/HTML.jpg" alt="HTML Logo" class="skill-logo">
+            </div>
+
+            <div class="skill-box">
+                <p class="skill-name">CSS <br> Experience: 2 Years </p>
+                <span class="skill-arrow">⬇</span>
+                <img src="images/CSS.jpg" alt="CSS Logo" class="skill-logo">
+            </div>
+            
+            <div class="skill-box">
+                <p class="skill-name">C++ <br> Experience: 1 Year</p>
+                <span class="skill-arrow">⬇</span>
+                <img src="images/C++.jpg" alt="C++ Logo" class="skill-logo">
+            </div>
+
+            <div class="skill-box">
+                <p class="skill-name">Java <br> Experience: 1 Year</p>
+                <span class="skill-arrow">⬇</span>
+                <img src="images/JAVA.jpg" alt="Java Logo" class="skill-logo">
+            </div>
+        </div>
+     </section>
+
+
+<!-- ******************************************************************************************************************************************** -->
+    <!-- SOCIAL MEDIA -->
+    <section id="social-media">
+        <h1>Social Media</h1>
+        <div class="social-grid">
+            <div class="social-box">
+                    <a href="https://www.github.com/andileMostert/andileMostert" target="_blank" class="social-name">GitHub</a>
+                    <span class="social-arrow">⬇</span>
+                    <img src="images/GitGit.jpg" alt="github Logo" class="social-logo">
+            </div>
+
+            <div class="social-box">
+                    <a href="https://www.linkedin.com/in/andile-mostert-0b1008142?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="social-name">LinkedIn</a>
+                    <span class="social-arrow">⬇</span>
+                    <img src="images/Linked.jpg" alt="LinkedIn Logo" class="social-logo">
+            </div>
+
+            <div class="social-box">
+                    <a href="https://www.instagram.com/yourprofile" target="_blank" class="social-name">Instagram</a>
+                    <span class="social-arrow">⬇</span>
+                    <img src="images/insta.jpg" alt="Instagram Logo" class="social-logo">
+            </div>
+
+            <div class="social-box">
+                    <a href="https://www.facebook.com/yourprofile" target="_blank" class="social-name">Facebook</a>
+                    <span class="social-arrow">⬇</span>
+                    <img src="images/Facebook.jpg" alt="Facebook Logo" class="social-logo">
+            </div>
+            </div>
+    </section>
+
+<!-- ******************************************************************************************************************************************** -->
+
+    <!-- CONTACT DETAILS -->
+    <section id="contact-details">
+        <h1>Contact Details</h1>
+        <p>Email: mostertandrew6@gmail.com</p>
+        <p>Phone: (+27) 67 636 0231</p>
+    </section>
+
+<!-- ******************************************************************************************************************************************** -->
+
+    <!-- CONTACT FORM -->
+    <section id="contact-page">
+        <div class="contact-box">
+        <h1>Get in Touch</h1>
+        
+        <form>
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Your email" required>
+            <textarea placeholder="Your message"></textarea>
+            <a href="mostertandrew6@gmail.com">
+            <button type="submit">Send Email</button></a>
+        </form>
+        </div>
+    </section>
+
+    <!-- ******************************************************************************************************************************************** -->
+
+    <!-- LIVE CLOCK -->
+    <section id="clock">
+        <div class="clock-box">
+        <h2>Current Date & Time</h2>
+        <p id="current-time"></p>
+        </div>
+    </section>
+
+    <script>
+        const time = document.getElementById("current-time");
+
+        setInterval(() => {
+            const date = new Date();
+            time.innerHTML =
+                date.toLocaleDateString() + "<br>" + date.toLocaleTimeString();
+        }, 1000);
+    </script>
+
+</body>
+</html>
+
+<!-- ******************************************************************************************************************************************** -->
+     

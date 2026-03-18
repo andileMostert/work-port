@@ -1,0 +1,207 @@
+
+/* WRAPPING EVERYTHING */
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* ***************************************************************************/
+/* TABLETS & PHONES */
+@media (max-width: 768px) {
+    bod {
+        font-size: 14px;
+    }
+    #header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    #header img {
+        width: 140px;
+        height: auto;
+    }
+    .skills-grid,
+    .social-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-box {
+        width: 100%;
+        max-width: 100%;
+    }
+    .clock-box {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+/* EXTRA AMLL PHONES  */
+    @media (max-width: 480px) {
+    body {
+        font-size: 13px;
+    }
+    h1, h2, h3, h6 {
+        font-size: 1.2rem;
+    }
+}
+/* ************************************************************************* */
+
+/* BOX SHADOW EFFECT OPTION-1*/
+/* @keyframes shadowRotate {
+    0% {
+        box-shadow: 0 5px 15px #800020;
+    }
+    25% {
+        box-shadow: 5px 0 15px lightslategray;
+    }
+    50% {
+        box-shadow: 0 -5px 15px darkslategrey;
+    }
+    75% {
+        box-shadow: -5px 0 15px #800020;
+    }
+    100% {
+        box-shadow: 0 5px 15px #800020;
+    }
+} */
+
+/* ************************************************************************* */
+/* HEADER SECTION */
+#head-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    justify-content: center;
+}
+.header-btn {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-direction: column;
+    column-gap: 20px;
+}
+.header-btn:hover {
+    transform: translateY(-5px);
+    background-color: #aaaaaa;
+    transform: scale(1.0);
+}
+
+/* ************************************************************************* */
+/* CONTACT PAGE SECTION */
+#contact-page {
+    padding: 30px 20px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3;
+}
+#contact-page h1,
+.contact-box form {
+    position: relative;
+    font-weight: bold;
+    color: white;
+    z-index: 2;
+}
+/* CONTACT BOX */
+.contact-box {
+    position: relative;
+    background-image: url("images/Red.jpg");
+    background-size: cover;          /* fills the box */
+    background-repeat: no-repeat;
+    background-position: center;
+
+    padding: 20px;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    overflow: hidden;
+    z-index: 0;
+}
+
+/* Blurred overlay */
+.contact-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: inherit;
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(6px) brightness(0.9); /* smooth blur, still visible */
+    
+    z-index: -1;
+}
+/* TITLE */
+.contact-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+/* INPUT & TEXTAREA */
+.contact-box input,
+.contact-box textarea {
+    padding: 12px;
+    font-size: 1rem;
+    
+    border: none;
+    border: 1px solid black;
+    border-radius: 8px;
+    outline: none;
+}
+/* TEXTAREA SIZE */
+.contact-box textarea {
+    min-height: 120px;
+    resize: vertical;
+    z-index: 3;
+}
+/* INPUT FOCUS EFFECT */
+.contact-box button {
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+/* BUTTON HOVER */
+.contact-box button:hover {
+    background-color:#aaaaaa;
+}
+/* ************************************************************************* */
+/* CLOCK SECTION */
+#clock {
+    padding: 50px 20px;
+    /* background-color: white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.clock-box {
+    /* background-color: white; */
+    padding: 25px 40px;
+    /* border-radius: 12px; */
+    /* box-shadow: 0 10px 30px rgba(0,0,0,0.1); */
+    text-align: center;
+    color: black;
+}
+.clock-box h2 {
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+#current-time {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}

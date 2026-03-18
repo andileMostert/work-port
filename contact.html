@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    
+
+
+<!-- ******************************************************************************************************************************************** -->
+
+        <div id="head-buttons">
+        <a href="index.html">
+            <button class="header-btn">Home</button></a>
+            <a href="resume.html">
+            <button class="header-btn">Resume</button></a>
+            </div>
+
+<!-- ******************************************************************************************************************************************** -->
+
+    <!-- CONTACT FORM -->
+    <section id="contact-page">
+        <div class="contact-box">
+        <h1>Get in Touch</h1>
+        
+        <form>
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Your email" required>
+            <textarea placeholder="Your message"></textarea>
+            <a href="mostertandrew6@gmail.com">
+            <button type="submit">Send Email</button></a>
+        </form>
+        </div>
+    </section>
+
+    <!-- ******************************************************************************************************************************************** -->
+
+    <!-- LIVE CLOCK -->
+    <section id="clock">
+        <div class="clock-box">
+        <h2>Current Date & Time</h2>
+        <p id="current-time"></p>
+        </div>
+    </section>
+
+    <script>
+        const time = document.getElementById("current-time");
+
+        setInterval(() => {
+            const date = new Date();
+            time.innerHTML =
+                date.toLocaleDateString() + "<br>" + date.toLocaleTimeString();
+        }, 1000);
+    </script>
+
+</body>
+</html>
+
+<!-- ******************************************************************************************************************************************** -->
+
+
+</body>
+</html>

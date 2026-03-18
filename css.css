@@ -1,0 +1,283 @@
+/* ***********************************************
+*****HIS IS THE CSS SECTION FOR MY RESUME *****
+*********************************************** */
+
+/* WRAPPING EVERYTHING */
+img {
+    max-width: 100%;
+    height: auto;
+}
+/* ***************************************************************************/
+/* THANOS EFFECT */
+@keyframes thanosFades {
+    0% {
+        opacity: 1;
+        filter: grayscale(100%) blur(0);
+        transform:translateX(0) scale3d(1)
+    }
+    40% {
+        opacity: 0.7;
+        filter: grayscale(100%) blur(1px);
+    }
+    70% {
+        opacity: 0.3;
+        filter: grayscale(100%) blur(4px);
+        transform: translateX(20px) scale(0.98);
+    }
+    100% {
+        opacity: 0;
+        filter: grayscale(100%) blur(10px);
+        transform: translateX(40px) scale(0.95);
+    }
+}
+/* ***************************************************************************/
+/* TABLETS & PHONES */
+@media (max-width: 768px) {
+    bod {
+        font-size: 14px;
+    }
+    #header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    #header img {
+        width: 140px;
+        height: auto;
+    }
+    .skills-grid,
+    .social-grid {
+        grid-template-columns: 1fr;
+    }
+    .contact-box {
+        width: 100%;
+        max-width: 100%;
+    }
+    .clock-box {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+/* EXTRA AMLL PHONES  */
+    @media (max-width: 480px) {
+    body {
+        font-size: 13px;
+    }
+    h1, h2, h3, h6 {
+        font-size: 1.2rem;
+    }
+}
+/* ************************************************************************* */
+/* BOX SHADOW EFFECT OPTION-1*/
+@keyframes shadowRotate {
+    0% {
+        box-shadow: 0 5px 15px #800020;
+    }
+    25% {
+        box-shadow: 5px 0 15px lightslategray;
+    }
+    50% {
+        box-shadow: 0 -5px 15px darkslategrey;
+    }
+    75% {
+        box-shadow: -5px 0 15px #800020;
+    }
+    100% {
+        box-shadow: 0 5px 15px #800020;
+    }
+}
+/* ***************************************************************************/
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+/* ***************************************************************************/
+/* HEADER & CONTACT DETAILS  */
+#heading {
+    margin: 15px;
+    color: black;
+    text-align: center;
+}
+#header-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+.header-btn {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-direction: column;
+    column-gap: 20px;
+}
+.header-btn:hover {
+    transform: translateY(-5px);
+    background-color: #aaaaaa;
+    transform: scale(1.0);
+}
+#home {
+    position: relative;
+    text-align: left;
+}
+#name {
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+.header-text {
+    display: flex;
+    justify-content: center;
+}
+.header-text p {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
+/* #name:hover {
+    color: #aaaaaa;
+    transform: scale(1.02);
+} */
+/* ***************************************************************************/
+/* PROFESSIONAL SUMMARY  */
+#summary {
+    margin: 15px;
+    color: black;
+    text-align: center;
+}
+.summary-text {
+    display: flex;
+    justify-content: center;
+}
+.summary-text p {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
+/* ***************************************************************************/
+/* QUALIFICATIONS SECTION */
+#qualif {
+    padding: 40px 20px;
+    background-color: white;
+    text-align: center;
+}
+.qualif-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+.qualif-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin:35px ;
+    display: flex;
+
+    flex: 1 1 280px;
+
+    flex-direction: column;
+    align-items: center;
+
+    animation: shadowRotate 4s linear infinite;
+}
+/* .qualif-box {
+    background-color: white;
+    padding: 20px;
+    margin: 25px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 5px 15px #800020;
+    transition: transform 0.3s;
+} */
+.qualif-box:hover {
+    transform: translateY(-5px);
+    background-color: #aaaaaa;
+}
+.qualif-arrow img {
+    /* display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: black;
+    margin: 2px 0 4px; */
+    width: 50px;
+    height: auto;
+    display: block;
+}
+.quality-arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+.qualif-year {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+/* ***************************************************************************/
+/* TECHNICAL SKILLS SECTION */
+#skill {
+    margin: 15px;
+    color: black;
+    text-align: center;
+}
+.skill-text {
+    display: flex;
+    justify-content: center;
+}
+.skill-text p {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
+/* ***************************************************************************/
+/* EXPERIENCE */
+#experience {
+    margin: 15px;
+    color: black;
+    text-align: center;
+}
+.experience-text {
+    display: flex;
+    justify-content: center;
+}
+.experience-text p {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
+/* ***************************************************************************/
+/* REFERENCE */
+#references {
+    margin: 15px;
+    color: black;
+    text-align: center;
+}
+.references-text {
+    display: flex;
+    justify-content: center;
+}
+.references-text p {
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.3s;
+}
